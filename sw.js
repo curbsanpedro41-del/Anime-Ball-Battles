@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "anime-ball-battle-v2";
+const CACHE_NAME = "anime-ball-battle-v3";
 
 const APP_FILES = [
   "./",
